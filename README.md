@@ -2,7 +2,7 @@ Mô phỏng Mạng Content Addressable Network (CAN)
 Dự án này là một hệ thống mô phỏng mạng Content Addressable Network (CAN) — một dạng bảng băm phân tán (DHT) hoạt động trên không gian tọa độ Cartesian 2 chiều
 . Hệ thống được xây dựng để lưu trữ và quản lý dữ liệu sản phẩm dựa trên các thuộc tính định lượng là Giá (Price) và Đánh giá (Rating)
 .
-📌 Tổng quan hệ thống
+ Tổng quan hệ thống
 Không gian mạng được định nghĩa là một mặt phẳng tọa độ 100×100:
 Trục X (Giá): Ánh xạ từ giá sản phẩm thực tế sang dải tọa độ 0−100
 .
@@ -10,7 +10,7 @@ Trục Y (Đánh giá): Ánh xạ từ điểm đánh giá thực tế sang dả
 .
 Node: Mỗi node chịu trách nhiệm quản lý một vùng hình chữ nhật và lưu trữ các bản ghi (records) nằm trong vùng tọa độ đó
 .
-✨ Tính năng nổi bật
+ Tính năng nổi bật
 1. Quản lý Node & Cân bằng tải (Load Balancing)
 Khởi tạo: Hệ thống bắt đầu với 4 node gốc chia đều không gian ban đầu
 .
@@ -30,7 +30,7 @@ Cấu trúc Topology (NetworkX): Hiển thị các kết nối láng giềng gi�
 .
 Metrics: Theo dõi các chỉ số thời gian thực như Tổng số Node, Tổng số bản ghi và Số bước nhảy trung bình (Avg Hops)
 .
-📂 Cấu trúc mã nguồn
+ Cấu trúc mã nguồn
 csdlpt-can/
 ├── core/                    # Logic cốt lõi của mạng CAN
 │   ├── overlay.py           # Định nghĩa Node và khởi tạo mạng
@@ -46,7 +46,7 @@ csdlpt-can/
 ├── app.py                   # Giao diện chính chạy bằng Streamlit
 ├── generate_data.py         # Script khởi tạo và chuẩn hóa dữ liệu gốc
 └── requirements.txt         # Danh sách thư viện cần thiết
-🚀 Hướng dẫn cài đặt và khởi chạy
+ Hướng dẫn cài đặt và khởi chạy
 1. Cài đặt thư viện
 Yêu cầu Python 3.8 trở lên. Sử dụng pip để cài đặt các gói phụ thuộc
 :
@@ -59,7 +59,7 @@ python generate_data.py
 Khởi động giao diện web tương tác
 :
 streamlit run app.py
-📊 Chỉ số đánh giá
+ Chỉ số đánh giá
 Average Hops: Đo lường độ trễ trung bình của mạng khi thực hiện tìm kiếm
 .
 Load Distribution: Quan sát bảng "Thông tin Node" để đánh giá hiệu quả của cơ chế chia tách dựa trên tải trọng (số lượng bản ghi trên mỗi node)
