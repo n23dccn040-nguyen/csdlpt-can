@@ -47,13 +47,13 @@ df = df.rename(columns={
 df["x"] = (
     (df["price"] - df["price"].min()) /
     (df["price"].max() - df["price"].min())
-)
+)*100
 
 # Normalize Y
 df["y"] = (
     (df["rating"] - df["rating"].min()) /
     (df["rating"].max() - df["rating"].min())
-)
+)*100
 
 # Product IDs
 df["product_id"] = [
